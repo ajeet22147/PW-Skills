@@ -1,3 +1,3 @@
 # PW-Skills
-Tech Stack: HTML & Tailwind CSS
+Tech Stack: HTML,CSS & Tailwind CSS
 </br>
